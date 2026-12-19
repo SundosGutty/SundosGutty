@@ -26,4 +26,4 @@ The good stuff is pinned below 👇
 
 Put me somewhere I've never been, with a new culture to get to know, streets with no plan and food I can't pronounce, and I'm SUPER happy. Back home, I foster dogs until they find their forever families, like this sleepy one.
 
-<img src="images/foster-dog.jpg" alt="A black and white foster dog asleep on a sofa" width="100%">
+<img src="images/foster-dog.jpg" alt="A black and white foster dog asleep on a sofa" width="260">
